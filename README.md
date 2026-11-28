@@ -1,6 +1,6 @@
 # Referências de Datasets
 
-Olá! Para facilitar o trabalho no notebook, aqui está uma breve descrição dos arquivos de dados carregados e disponíveis no ambiente:
+Olá! Para facilitar o trabalho, aqui está uma breve descrição dos arquivos de dados carregados e disponíveis no ambiente:
 
 1. **`tarifas-homologadas-distribuidoras-energia-eletrica.csv`**:
    - Contém o histórico de tarifas de energia elétrica homologadas pela ANEEL para a distribuidora Neoenergia. Este dataset já foi filtrado a partir do banco de dados original e possui apenas dados para o ano de 2026, contemplando a tarifa branca e a tarifa convencional.
