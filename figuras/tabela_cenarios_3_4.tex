@@ -1,0 +1,23 @@
+\begin{table}[H]
+  \centering
+  \caption{Consumo diário por posto tarifário e custo diário nos quatro cenários avaliados.}
+  \label{tab:cenarios_otimizacao}
+  \small
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    & \multicolumn{4}{c}{\textbf{Consumo (kWh/dia)}} & \multicolumn{2}{c}{\textbf{Custo (R\$/dia)}} \\
+    \cmidrule(lr){2-5} \cmidrule(l){6-7}
+    \textbf{Cenário} & \textbf{\shortstack{Fora de\\ponta}} & \textbf{\shortstack{Interme-\\diário}} & \textbf{Ponta} & \textbf{Total} & \textbf{Convencional} & \textbf{Branca} \\
+    \midrule
+    Cenário 1: Convencional (Baseline) & 9,15 & 2,10 & 5,35 & 16,60 & \textbf{13,26} & 17,65 \\
+    Cenário 2: Branca (Baseline)       & 9,15 & 2,10 & 5,35 & 16,60 & 13,26 & \textbf{17,65} \\
+    Cenário 3: Convencional (MILP)     & 11,90 & 0,60 & 4,10 & 16,60 & \textbf{13,26} & 15,74 \\
+    Cenário 4: Branca (MILP)           & 11,90 & 0,60 & 4,10 & 16,60 & 13,26 & \textbf{15,74} \\
+    \midrule
+    Economia Cenário 3 vs 1 & \multicolumn{4}{c}{---} & 0,00 (0,0\%) & --- \\
+    Economia Cenário 4 vs 2 & \multicolumn{4}{c}{---} & --- & 1,91 (10,8\%) \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip
+  {\footnotesize Fonte: Elaborado pelos autores (2026). Simulação MILP. Tarifas líquidas sem tributos e sem bandeiras.\par}
+\end{table}
